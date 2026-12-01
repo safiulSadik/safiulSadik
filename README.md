@@ -11,7 +11,7 @@
 ### 🕋 Quranic Verse of the Hour
 
 <!-- quran-verse-start -->
-> 📖 *behold, we stand in awe of our Sustainer's judgment on a distressful, fateful Day!"* — **Al-Insaan (76:10)**
+> 📖 *WHEN THE SKY is split asunder,* — **Al-Inshiqaaq (84:1)**
 <!-- quran-verse-end -->
 
 ---
