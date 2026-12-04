@@ -11,7 +11,7 @@
 ### 🕋 Quranic Verse of the Hour
 
 <!-- quran-verse-start -->
-> 📖 *not one [was there] but gave the lie to the apostles - and thereupon My retribution fell due.* — **Saad (38:14)**
+> 📖 *And [always] does He give you something out of what you may be asking of Him; and should you try to count God's blessings, you could never compute them. [And yet,] behold, man is indeed most persistent in wrongdoing, stubbornly ingrate!* — **Ibrahim (14:34)**
 <!-- quran-verse-end -->
 
 ---
