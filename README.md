@@ -11,7 +11,7 @@
 ### 🕋 Quranic Verse of the Hour
 
 <!-- quran-verse-start -->
-> 📖 *[But] woe on that Day unto those who give the lie to the truth,* — **Al-Mursalaat (77:47)**
+> 📖 *And [thus, O Prophet,] We have sent thee as [an evidence of Our] grace towards all the worlds.* — **Al-Anbiyaa (21:107)**
 <!-- quran-verse-end -->
 
 ---
