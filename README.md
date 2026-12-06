@@ -11,7 +11,7 @@
 ### 🕋 Quranic Verse of the Hour
 
 <!-- quran-verse-start -->
-> 📖 *And [thus, O Prophet,] We have sent thee as [an evidence of Our] grace towards all the worlds.* — **Al-Anbiyaa (21:107)**
+> 📖 *Is such [a paradise] the better welcome - or the [hellish] tree of deadly fruit?* — **As-Saaffaat (37:62)**
 <!-- quran-verse-end -->
 
 ---
