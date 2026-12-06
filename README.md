@@ -11,7 +11,7 @@
 ### 🕋 Quranic Verse of the Hour
 
 <!-- quran-verse-start -->
-> 📖 *Is such [a paradise] the better welcome - or the [hellish] tree of deadly fruit?* — **As-Saaffaat (37:62)**
+> 📖 *[Pray thus] for, behold, We are most cer­tainly able to let thee witness [the fulfillment, even in this world, of] whatever We promise them!* — **Al-Muminoon (23:95)**
 <!-- quran-verse-end -->
 
 ---
