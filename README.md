@@ -11,7 +11,7 @@
 ### 🕋 Quranic Verse of the Hour
 
 <!-- quran-verse-start -->
-> 📖 *Say [O Muhammad]: “He who knows all the mysteries of the heavens and the earth has bestowed from on high this [Qur’an upon me]! Verily, He is much-forgiving, a dispenser of grace!”* — **Al-Furqaan (25:6)**
+> 📖 *although thou art not accountable for his failure to attain to purity;* — **Abasa (80:7)**
 <!-- quran-verse-end -->
 
 ---
