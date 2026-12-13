@@ -11,7 +11,7 @@
 ### 🕋 Quranic Verse of the Hour
 
 <!-- quran-verse-start -->
-> 📖 *although thou art not accountable for his failure to attain to purity;* — **Abasa (80:7)**
+> 📖 *He answered: "Dost thou dislike my gods, O Abraham? Indeed, if thou desist not, I shall most certainly cause thee to be stoned to death! Now begone from me for good!"* — **Maryam (19:46)**
 <!-- quran-verse-end -->
 
 ---
