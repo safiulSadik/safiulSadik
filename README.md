@@ -11,7 +11,7 @@
 ### 🕋 Quranic Verse of the Hour
 
 <!-- quran-verse-start -->
-> 📖 *to God, unto whom all that is in the heavens and all that is on earth belongs. But woe unto those who deny the truth: for suffering severe* — **Ibrahim (14:2)**
+> 📖 *thus separating [right and wrong] with all clarity,* — **Al-Mursalaat (77:4)**
 <!-- quran-verse-end -->
 
 ---
