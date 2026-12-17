@@ -11,7 +11,7 @@
 ### 🕋 Quranic Verse of the Hour
 
 <!-- quran-verse-start -->
-> 📖 *only burning despair and ice-cold darkness:* — **An-Naba (78:25)**
+> 📖 *and gardens, and springs -:* — **Ash-Shu'araa (26:134)**
 <!-- quran-verse-end -->
 
 ---
