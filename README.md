@@ -11,7 +11,7 @@
 ### 🕋 Quranic Verse of the Hour
 
 <!-- quran-verse-start -->
-> 📖 *thus separating [right and wrong] with all clarity,* — **Al-Mursalaat (77:4)**
+> 📖 *But nay, [O men,] you prefer the life of this world,* — **Al-A'laa (87:16)**
 <!-- quran-verse-end -->
 
 ---
