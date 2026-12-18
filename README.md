@@ -11,7 +11,7 @@
 ### 🕋 Quranic Verse of the Hour
 
 <!-- quran-verse-start -->
-> 📖 *and gardens, and springs -:* — **Ash-Shu'araa (26:134)**
+> 📖 *Some of the followers of earlier revelation would love to lead you astray: yet none do they lead astray but themselves, and perceive it not.* — **Aal-i-Imraan (3:69)**
 <!-- quran-verse-end -->
 
 ---
