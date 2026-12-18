@@ -11,7 +11,7 @@
 ### 🕋 Quranic Verse of the Hour
 
 <!-- quran-verse-start -->
-> 📖 *Some of the followers of earlier revelation would love to lead you astray: yet none do they lead astray but themselves, and perceive it not.* — **Aal-i-Imraan (3:69)**
+> 📖 *and how it is imbued with moral failings as well as with consciousness of God!* — **Ash-Shams (91:8)**
 <!-- quran-verse-end -->
 
 ---
