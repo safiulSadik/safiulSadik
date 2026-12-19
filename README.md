@@ -11,7 +11,7 @@
 ### 🕋 Quranic Verse of the Hour
 
 <!-- quran-verse-start -->
-> 📖 *and the mountains [its] pegs?* — **An-Naba (78:7)**
+> 📖 *And, indeed, [many of] those who lived aforetime did give the lie [to My warnings]: and how awesome was My rejection [of them]!* — **Al-Mulk (67:18)**
 <!-- quran-verse-end -->
 
 ---
