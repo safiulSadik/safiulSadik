@@ -11,7 +11,7 @@
 ### 🕋 Quranic Verse of the Hour
 
 <!-- quran-verse-start -->
-> 📖 *and, withal, deny all assistance [to their fellow-men]!* — **Al-Maa'un (107:7)**
+> 📖 *and left him thus to be remembered among later generations:* — **As-Saaffaat (37:108)**
 <!-- quran-verse-end -->
 
 ---
