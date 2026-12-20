@@ -11,7 +11,7 @@
 ### 🕋 Quranic Verse of the Hour
 
 <!-- quran-verse-start -->
-> 📖 *And so the two went on, till, when they met a young man, [the sage] slew him -(whereupon Moses] exclaimed: "Hast thou slain an innocent human being without [his having taken] another man's life? Indeed, thou hast done a terrible thing!"* — **Al-Kahf (18:74)**
+> 📖 *And yet, whenever God alone is mentioned, the hearts of those who will not believe in the life to come contract with bitter aversion - whereas, when those [imaginary powers] are mentioned side by side with Him, lo, they rejoice!* — **Az-Zumar (39:45)**
 <!-- quran-verse-end -->
 
 ---
