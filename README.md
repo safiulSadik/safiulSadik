@@ -11,7 +11,7 @@
 ### 🕋 Quranic Verse of the Hour
 
 <!-- quran-verse-start -->
-> 📖 *and left him thus to be remembered among later generations:* — **As-Saaffaat (37:108)**
+> 📖 *And so the two went on, till, when they met a young man, [the sage] slew him -(whereupon Moses] exclaimed: "Hast thou slain an innocent human being without [his having taken] another man's life? Indeed, thou hast done a terrible thing!"* — **Al-Kahf (18:74)**
 <!-- quran-verse-end -->
 
 ---
