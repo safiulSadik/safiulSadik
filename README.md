@@ -11,7 +11,7 @@
 ### 🕋 Quranic Verse of the Hour
 
 <!-- quran-verse-start -->
-> 📖 *“This, then, is the hell of which you were warned again and again:* — **Yaseen (36:63)**
+> 📖 *[By behaving thus,] he invokes, instead of God, something that can neither harm nor benefit him: [and] this is indeed the utmost one can go astray.* — **Al-Hajj (22:12)**
 <!-- quran-verse-end -->
 
 ---
