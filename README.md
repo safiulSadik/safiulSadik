@@ -11,7 +11,7 @@
 ### 🕋 Quranic Verse of the Hour
 
 <!-- quran-verse-start -->
-> 📖 *[By behaving thus,] he invokes, instead of God, something that can neither harm nor benefit him: [and] this is indeed the utmost one can go astray.* — **Al-Hajj (22:12)**
+> 📖 *Thou art not, by thy Sustainer's grace, a madman!* — **Al-Qalam (68:2)**
 <!-- quran-verse-end -->
 
 ---
