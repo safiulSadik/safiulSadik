@@ -11,7 +11,7 @@
 ### 🕋 Quranic Verse of the Hour
 
 <!-- quran-verse-start -->
-> 📖 *Verily, man is bound to lose himself* — **Al-Asr (103:2)**
+> 📖 *not as payment for favours received,* — **Al-Lail (92:19)**
 <!-- quran-verse-end -->
 
 ---
