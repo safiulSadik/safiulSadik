@@ -11,7 +11,7 @@
 ### 🕋 Quranic Verse of the Hour
 
 <!-- quran-verse-start -->
-> 📖 Could not fetch verse at this time. — ****
+> 📖 *of one-half thereof - or make it a little less than that,* — **Al-Muzzammil (73:3)**
 <!-- quran-verse-end -->
 
 ---
