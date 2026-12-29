@@ -11,7 +11,7 @@
 ### 🕋 Quranic Verse of the Hour
 
 <!-- quran-verse-start -->
-> 📖 *for behold, unto Us will be their return,* — **Al-Ghaashiya (88:25)**
+> 📖 *[SAY, O Muhammad:] “I have been bidden to worship the Sustainer of this City – Him who has made it sacred, and unto whom all things belong: and I have been bidden to be of those who surrender themselves to Him,* — **An-Naml (27:91)**
 <!-- quran-verse-end -->
 
 ---
