@@ -11,7 +11,7 @@
 ### 🕋 Quranic Verse of the Hour
 
 <!-- quran-verse-start -->
-> 📖 *of one-half thereof - or make it a little less than that,* — **Al-Muzzammil (73:3)**
+> 📖 *for behold, unto Us will be their return,* — **Al-Ghaashiya (88:25)**
 <!-- quran-verse-end -->
 
 ---
