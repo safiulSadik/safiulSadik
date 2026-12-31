@@ -11,7 +11,7 @@
 ### 🕋 Quranic Verse of the Hour
 
 <!-- quran-verse-start -->
-> 📖 *BEHOLD, it is indeed for Us to grace [you] with guidance;* — **Al-Lail (92:12)**
+> 📖 *and then leave them alone, and wait [for the truth to unfold as] they, behold, are waiting.* — **As-Sajda (32:30)**
 <!-- quran-verse-end -->
 
 ---
