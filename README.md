@@ -11,7 +11,7 @@
 ### 🕋 Quranic Verse of the Hour
 
 <!-- quran-verse-start -->
-> 📖 *Hence, as soon as we heard this [call to His] guidance, we came to believe in it: and he who believes in his Sustainer need never have fear of loss or injustice.* — **Al-Jinn (72:13)**
+> 📖 *[Be patient:] for this is nought else but a reminder [from God] to all mankind.* — **Al-Qalam (68:52)**
 <!-- quran-verse-end -->
 
 ---
